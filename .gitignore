@@ -36,3 +36,4 @@ Thumbs.db
 
 # patch zips and archives (never commit these)
 *.zip
+AGENTS.md
